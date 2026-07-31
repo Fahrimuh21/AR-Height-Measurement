@@ -1,0 +1,20 @@
+{
+  "cameras": [
+    {
+      "name": "kamera_depan",
+      "H_cam": 1.5,
+      "theta_deg": 12.0,
+      "fy": 900.0,
+      "cy": 360.0,
+      "sigma_m": 0.02
+    },
+    {
+      "name": "kamera_samping",
+      "H_cam": 1.6,
+      "theta_deg": 14.0,
+      "fy": 900.0,
+      "cy": 360.0,
+      "sigma_m": 0.03
+    }
+  ]
+}
